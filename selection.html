@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Details - Intronnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">INTRONNECT</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#" onclick="localStorage.removeItem('user'); window.location.href='index.html'">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="hero-section" style="max-width: 800px; margin: 0 auto;">
+            <h2 class="hero-title" style="font-size: 2rem;">Find Your Mentor</h2>
+            <p class="hero-subtitle">Select your details to connect with seniors</p>
+
+            <form id="selection-form" style="text-align: left; margin-top: 2rem;">
+                <div class="form-group">
+                    <label>College</label>
+                    <div id="user-college-display"
+                        style="padding: 0.8rem; background: rgba(255,255,255,0.8); border-radius: 8px; font-weight: bold; color: var(--primary-color);">
+                        Loading...
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="branch">Branch</label>
+                    <select id="branch" required>
+                        <option value="">Select Branch</option>
+                        <!-- Populated by JS -->
+                    </select>
+                </div>
+
+
+
+                <button type="submit" class="btn" style="width: 100%;">Search Seniors</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Intronnect. All rights reserved. | Founder: MD ARBAZ</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seniors Directory - Intronnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">INTRONNECT</div>
+        <div class="nav-links">
+            <a href="selection.html">Change Selection</a>
+            <a href="#" onclick="localStorage.removeItem('user'); window.location.href='index.html'">Logout</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h2>Seniors Directory</h2>
+            <a href="selection.html" class="btn btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Back to
+                Filters</a>
+        </div>
+
+        <div style="margin-bottom: 2rem;">
+            <input type="text" id="search-input" placeholder="Search by Name or Enrollment Number..."
+                style="width: 100%; padding: 1rem; border-radius: 8px; border: none; font-size: 1rem; box-shadow: var(--shadow);">
+        </div>
+
+        <div id="directory-results" class="directory-grid">
+            <!-- Results populated by JS -->
+            <p>Loading...</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Intronnect. All rights reserved. | Founder: MD ARBAZ</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

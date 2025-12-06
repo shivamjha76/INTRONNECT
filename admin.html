@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Entry - Intronnect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">INTRONNECT</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+
+            <div class="form-group">
+                <label for="enrollment">Enrollment Number</label>
+                <input type="text" id="enrollment" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="college">College</label>
+                <select id="college" required>
+                    <option value="">Select College</option>
+                    <!-- Populated by JS -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="branch">Branch</label>
+                <select id="branch" required>
+                    <option value="">Select Branch</option>
+                    <!-- Populated by JS -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="department">Department</label>
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <!-- Populated by JS -->
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="batch">Batch (Year)</label>
+                <input type="text" id="batch" placeholder="e.g. 2020-2024" required>
+            </div>
+        </div>
+
+        <div class="form-group" style="margin-top: 1rem;">
+            <button type="submit" class="btn" style="width: 100%;">Add Student</button>
+        </div>
+        </form>
+        </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Intronnect. All rights reserved. | Founder: MD ARBAZ</p>
+        </footer>
+
+        <script src="js/main.js"></script>
+</body>
+
+</html>
